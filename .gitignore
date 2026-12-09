@@ -1,0 +1,33 @@
+# Contexto privado e arquivos locais de agentes
+AGENT_CONTEXT.md
+.agent/
+.agents/
+# Logs e relatórios gerados (documentação técnica em docs/ é versionada)
+logs/
+reports/
+relatorios/
+relatórios/
+*.log
+# Compilação e binários gerados
+build/
+dist/
+.pio/
+*.hex
+*.elf
+*.eep
+*.bin
+*.o
+*.a
+# Referências históricas locais e sketch legado
+/versions/
+/CyberPet/
+# Configuração local e credenciais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
