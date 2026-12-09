@@ -15,7 +15,7 @@ V3.2 aprovada visualmente pelo usuário; V3.2.1 separa DEV/PROD sem mudar regras
 - Avaliar drivers OLED mais leves, mantendo aparência e comportamento.
 - Testes unitários das regras de toque/idle e simulador do OLED.
 - Painel de diagnóstico serial com gráficos, calibração e exportação.
-- Controle de versões Git quando autorizado; nenhum repositório remoto criado nesta rodada.
+- Git local inicializado na branch main; configurar o remote quando disponibilizado pelo responsável.
 - Critério: comparar Flash/RAM e validar regressões antes de gravar.
 
 ## 3. Personalidade e animações
